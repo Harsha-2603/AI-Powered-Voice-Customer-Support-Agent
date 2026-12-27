@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop Assistant | Aditya Rice Traders</title>
+  <link rel="stylesheet" href="/app.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="page">
+    <header>
+      <p class="shop-name">Aditya Rice Traders</p>
+      <h1>Shop assistant</h1>
+      <p class="description">Ask about rice prices, opening hours, or home delivery.</p>
+    </header>
+
+    <section class="assistant" aria-label="Shop assistant">
+      <div class="voice-bar">
+        <button class="mic" id="mic" type="button" aria-pressed="false">Start recording</button>
+        <p class="status" id="status" role="status">Ready</p>
+      </div>
+
+      <div class="answer-area" id="answer-area" hidden>
+        <p id="transcript" class="transcript" hidden></p>
+        <p id="reply" class="reply" aria-live="polite"></p>
+        <button id="play" class="play" type="button" hidden>Play reply</button>
+      </div>
+
+      <form id="question-form">
+        <label for="question">Type a question</label>
+        <div class="question-row">
+          <input id="question" name="question" type="text" placeholder="How much is an Eagle bag?" maxlength="300" required>
+          <button id="send" class="send" type="submit">Send</button>
+        </div>
+      </form>
+      <div class="suggestions" aria-label="Sample questions">
+        <button type="button" data-question="How much is an Eagle bag?">Eagle bag price</button>
+        <button type="button" data-question="When do you close on Sunday?">Sunday hours</button>
+        <button type="button" data-question="Do you deliver?">Home delivery</button>
+      </div>
+    </section>
+  </main>
+</body>
+</html>

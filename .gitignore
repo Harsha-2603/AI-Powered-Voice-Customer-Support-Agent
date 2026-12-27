@@ -1,0 +1,38 @@
+# Only the application, approved shop document, and project guides are public.
+/*
+!/.gitignore
+!/README.md
+!/Shop-Information.md
+!/conversation.py
+!/customer_reply.py
+!/document_search.py
+!/voice_assistant.py
+!/windows_speech.ps1
+!/web_preview.py
+!/web_preview_assets/
+/web_preview_assets/*
+!/web_preview_assets/index.html
+!/web_preview_assets/app.css
+!/web_preview_assets/app.js
+!/web_preview_assets/recorder.js
+!/exotel_phone.py
+!/requirements-phone.txt
+!/test_exotel_phone.py
+!/Phone-Setup.md
+
+# Local files, recordings, tooling, and credentials.
+/rice details.jpeg
+/work/
+/.playwright-cli/
+/.github/modernize/
+/.venv/
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.wav
+*.log
+__pycache__/
+*.py[cod]
