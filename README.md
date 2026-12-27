@@ -1,4 +1,4 @@
-# Aditya Rice Traders shop assistant
+#AI-Powered Voice Customer Support Agent 
 
 A local voice and text assistant for rice prices, shop hours, and home delivery. The assistant reads [Shop-Information.md](Shop-Information.md) and uses its catalog and policies to answer customer questions. It sends live stock questions to staff.
 
